@@ -1,4 +1,4 @@
-# 💀 Cartel Banner
+# 🎨 Art-Grils
 
 > A high-contrast woodcut ASCII art terminal banner, auto-scaled to your terminal width.
 
@@ -32,8 +32,8 @@
 ### 1. Clone
 
 ```bash
-git clone https://github.com/Drug81/cartel-banner.git
-cd cartel-banner
+git clone https://github.com/Drug81/Art-Grils.git
+cd Art-Grils
 ```
 
 ### 2. Dependencies
