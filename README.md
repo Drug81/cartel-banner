@@ -2,9 +2,10 @@
 
 > A high-contrast woodcut ASCII art terminal banner, auto-scaled to your terminal width.
 
-<p align="center">
-  <img src="preview_terminal.png" alt="Terminal preview" width="700"/>
-</p>
+<table align="center"><tr>
+<td align="center"><b>White Woodcut</b><br><img src="preview_terminal.png" alt="White terminal preview" width="380"/></td>
+<td align="center"><b>Green Variant</b><br><img src="preview_terminal_green.png" alt="Green terminal preview" width="380"/></td>
+</tr></table>
 
 ---
 
